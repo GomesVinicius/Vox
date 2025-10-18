@@ -162,7 +162,7 @@ async def on_message(message):
     if message.attachments:
         for attachment in message.attachments:
             # Verifica se é um tipo de áudio comum
-            if attachment.filename.endswith(('.mp3', '.wav', '.m4a', '.ogg')):
+            if attachment.filename.endswith(('.mp3', '.wav', '.m4a', '.ogg', 'mp4')):
                 logger.info(f"🎵 Arquivo de áudio recebido: {attachment.filename} de {message.author}")
                 # Cria a pasta audios/ se não existir
                 os.makedirs("audios", exist_ok=True)
